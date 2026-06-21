@@ -23,11 +23,21 @@ $data = mysqli_fetch_all($result, MYSQLI_ASSOC);
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
 
-    <title>Hello, world!</title>
+    <title>Articles</title>
   </head>
-  <body>
-    <h1>Hello, world!</h1>
+  <body> 
+    <div class="card-header text-center">
+    <h1>ARTICLES</h1>
+    </div>
 
+    <div>
+        <a href="index.php">
+        <button type="button" class="btn btn-primary btn-lg" > Add article
+             
+        </button>
+        </a>
+<!-- <button type="button" class="btn btn-secondary btn-lg">Large button</button> -->
+    </div>
     <!-- Optional JavaScript; choose one of the two! -->
 
     <!-- Option 1: Bootstrap Bundle with Popper -->
@@ -38,8 +48,10 @@ $data = mysqli_fetch_all($result, MYSQLI_ASSOC);
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
     -->
-
-<table class="table">
+<div class="container">
+    <div class="card shadow">
+        <div class="card-body">
+<table class="table table-striped table-hover table table-bordered">
   <thead>
 
     <tr>
@@ -57,11 +69,19 @@ $data = mysqli_fetch_all($result, MYSQLI_ASSOC);
       <td><?= $row['created_on'] ?></td>
       <td><?= $row['title'] ?></td>
       <td><?= $row['article_description'] ?></td>
+      <td>
+        <a href="deletecontroller.php?id=<?= $row['id'] ?>">Delete</a>
+        &nbsp; &nbsp;
+        <a href="updatepage.php?id=<?= $row['id'] ?>">update</a>
+      </td>
     </tr>
    <?php } ?>
     
   </tbody>
 </table>
+    </div>
+    </div>
+</div>
 
 
   </body>

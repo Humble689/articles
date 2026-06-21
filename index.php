@@ -8,10 +8,12 @@
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
 
-    <title>Hello, world!</title>
+    <title>Articles</title>
   </head>
   <body>
-    <h1>Hello, world!</h1>
+    <div class="card-header text-center">
+    <h1>Articles</h1>
+    </div>
 
     <!-- Optional JavaScript; choose one of the two! -->
 
@@ -24,6 +26,9 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
     -->
 <div class="container">
+    <div class="row justify-content-center">
+    <div class="card shadow">
+        <div class="card-body">
 <form method="POST" action="insertcontroller.php">
     <div class="mb-3">
   <label for="exampleFormControlInput1" class="form-label">Title</label>
@@ -36,6 +41,18 @@
 </div>
 <button type="submit"  class="btn btn-primary" value="Save">Save</button>
 </form>
+        </div>
+    </div>
+    </div>
 </div>
+<div class="container-fluid d-flex  justify-content-end align-items-start">
+        <a href="readcontroller.php">
+        <button type="button" class="btn btn-primary btn-lg" > view articles
+             
+        </button>
+        </a>
+<!-- <button type="button" class="btn btn-secondary btn-lg">Large button</button> -->
+    </div>
+
   </body>
 </html>
