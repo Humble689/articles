@@ -13,5 +13,5 @@ if (!$result){
     echo "Failed... " . mysqli_error($conn);
 } else {
     echo "Insert was successful";
-    header("Location:readcontroller.php");
+    header("Location:readcontroller.php?msg=Article created sucessfully");
 }

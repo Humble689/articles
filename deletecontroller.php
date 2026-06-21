@@ -10,7 +10,7 @@ $result = mysqli_query($conn, $sql);
 
 if($result==TRUE){
     echo "Deleted successfully";
-    header("Location:readcontroller.php");
+    header("Location:readcontroller.php?msg=Article has been deleted");
     exit();
 } else{
     echo "ErroR". mysqli_error($conn);

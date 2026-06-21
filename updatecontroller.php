@@ -13,7 +13,7 @@ $result = mysqli_query($conn, $sql);
 
 
 if($result==true){
-    header("Location:readcontroller.php");
+    header("Location:readcontroller.php?msg=Article has been Updated");
 }else{
     die("Error".mysqli_error($conn));
 }

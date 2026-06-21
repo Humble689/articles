@@ -29,7 +29,15 @@ $data = mysqli_fetch_all($result, MYSQLI_ASSOC);
     <div class="card-header text-center">
     <h1>ARTICLES</h1>
     </div>
-
+    <?php 
+    if(!empty($_GET)){
+    
+    ?>
+<div class="alert alert-success alert-dismissible fade show" role="alert">
+  <?= $_GET['msg'] ?>
+  <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+</div>
+<?php } ?>
     <div>
         <a href="index.php">
         <button type="button" class="btn btn-primary btn-lg" > Add article
